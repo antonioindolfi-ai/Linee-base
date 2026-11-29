@@ -37,7 +37,8 @@ npm run dev          # server di sviluppo (http://localhost:5173)
 
 La versione compilata è committata nella cartella `big5-app/`, alla radice del repository. GitHub
 Pages la pubblica insieme agli altri file del branch servito, ad esempio
-`https://antonioindolfi-ai.github.io/Linee-base/big5-app/` se Pages serve `main` dalla radice.
+`https://antonioindolfi-ai.github.io/Linee-base/big5-app/`. Oggi Pages pubblica il branch
+`claude/fantacalcio-score-calculator-lvytmg`: la cartella `big5-app/` va aggiornata anche lì.
 
 Per aggiornarla dopo una modifica:
 
