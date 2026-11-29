@@ -85,3 +85,10 @@ describe('administration flow', () => {
     expect(screen.getByText('1/116')).toBeInTheDocument();
   });
 });
+
+describe('data erasure', () => {
+  it('a pristine session is not written to storage', () => {
+    render(<App />);
+    expect(localStorage.length).toBe(0);
+  });
+});

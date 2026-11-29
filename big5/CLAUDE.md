@@ -24,4 +24,5 @@ Scelte autonome: `docs/DECISIONS.md`. Dubbi di traduzione: `docs/REVIEW.md`.
 ## Comandi
 
 - `npm run check` = typecheck + lint + test (da eseguire a ogni milestone).
+- `npm run e2e` = Playwright (build + preview, viewport 390×844 e 1280×800, axe, rete, stampa).
 - `npm run import:ipip` rigenera `src/data/ipip-neo-120.json` dalla fonte (vendor/ipip o rete).

@@ -13,6 +13,7 @@ import {
   back,
   goTo,
   isComplete,
+  isPristine,
   newSession,
   next,
   sessionItems,
@@ -31,8 +32,13 @@ export function App() {
   const [session, setSession] = useState<Session>(() => loadSession(instrument.id) ?? blank());
   const [storageOk] = useState(storageAvailable);
 
+  const [notice, setNotice] = useState<string | null>(null);
+
+  // Persist only sessions with some content: a pristine session (intro, no answers) is not
+  // written, so after «Cancella i miei dati» the storage stays empty.
   useEffect(() => {
-    saveSession(session);
+    if (isPristine(session)) clearAllData();
+    else saveSession(session);
   }, [session]);
 
   const list = useMemo(() => sessionItems(items, session), [session]);
@@ -56,6 +62,7 @@ export function App() {
   const eraseAll = useCallback(() => {
     clearAllData();
     setSession(blank());
+    setNotice(it.intro.erased);
   }, []);
 
   let content;
@@ -68,10 +75,16 @@ export function App() {
           onToggleO6={(v) => setSession((s) => setOmitO6(items, s, v))}
           progress={{ done: answered, total: list.length }}
           completed={completed}
-          onStart={() => setSession((s) => goTo(s, 'instructions'))}
+          onStart={() => {
+            setNotice(null);
+            setSession((s) => goTo(s, 'instructions'));
+          }}
           onResume={() => setSession((s) => goTo(s, 'questions'))}
           onRestart={restart}
           onViewReport={() => setSession((s) => goTo(s, 'report'))}
+          instrument={instrument}
+          onImport={(s) => setSession(s)}
+          notice={notice}
         />
       );
       break;

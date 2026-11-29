@@ -24,6 +24,8 @@ export const it = {
     resume: (done: number, total: number) => `Riprendi (${done}/${total})`,
     restart: 'Ricomincia da capo',
     viewReport: 'Vedi il report',
+    importJson: 'Importa risultati salvati (JSON)',
+    erased: 'I tuoi dati sono stati cancellati da questo dispositivo.',
     restartConfirm:
       'Vuoi davvero ricominciare? Le risposte date finora su questo dispositivo verranno cancellate.',
     sourceNote:

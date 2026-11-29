@@ -57,6 +57,11 @@ export function isComplete(items: readonly ItemDef[], s: Session): boolean {
   return sessionItems(items, s).every((it) => isLikert(s.responses[it.n]));
 }
 
+/** True for a session the user has not started (nothing worth saving). */
+export function isPristine(s: Session): boolean {
+  return s.screen === 'intro' && Object.keys(s.responses).length === 0;
+}
+
 export function answer(
   s: Session,
   n: number,

@@ -80,3 +80,23 @@ Registro delle scelte non dettate esplicitamente da `docs/SPEC.md`.
 - **Stampa**: A4 con margini di 14 mm. Riepilogo e indicatori di qualità in prima pagina, una
   pagina per dominio, poi «Come leggere i risultati». Le azioni sono nascoste e i colori delle
   barre conservati (`print-color-adjust: exact`).
+
+## Export, stampa, accessibilità, e2e (milestone d)
+
+- **Formato di export** (`big5-ipip-neo-120-export`, versione 1):
+  - risposte come array `{n, response, timeMs, answerCount}`;
+  - opzioni; date di inizio, fine ed export;
+  - versioni di app e strumento, con l'hash della fonte;
+  - punteggi (somma, media, POMP, fascia ed eventualmente percentile/z) e indicatori di qualità.
+- **Import**: il file viene letto in locale (`File.text()`) e validato: formato, versione,
+  strumento, valori 1–5, item ammessi e nessun duplicato. **I punteggi vengono sempre ricalcolati**
+  dalle risposte, quelli del file non sono usati. Se il file è incompleto, il questionario riprende
+  dal primo item senza risposta.
+- **Download**: tramite URL `blob:`, quindi nessuna richiesta di rete.
+- **Sessione intatta non salvata**: nell'Intro, senza risposte, non si scrive nulla nello storage.
+  Così, dopo «Cancella i miei dati», lo storage resta vuoto anche dopo un ricaricamento.
+- **«Rifai il test»**: chiede conferma e cancella i dati salvati.
+- **Test di rete**: negli e2e ogni richiesta verso un host diverso da 127.0.0.1/localhost viene
+  registrata e il test fallisce se ce n'è anche una.
+- **axe**: regole WCAG 2.0/2.1/2.2 A e AA più best practice, su tutte le schermate e in entrambi i
+  temi. Il test fallisce per qualunque violazione serious o critical.

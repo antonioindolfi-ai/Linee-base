@@ -1,5 +1,8 @@
 import { useEffect, useRef } from 'react';
 import { Disclaimer } from '../components/Disclaimer';
+import { ImportButton } from '../components/ImportButton';
+import type { Session } from '../lib/session';
+import type { Instrument, InstrumentItem } from '../lib/types';
 import { it } from '../i18n/it';
 
 interface Props {
@@ -12,6 +15,9 @@ interface Props {
   onResume: () => void;
   onRestart: () => void;
   onViewReport: () => void;
+  instrument: Instrument<InstrumentItem>;
+  onImport: (s: Session) => void;
+  notice?: string | null;
 }
 
 export function IntroScreen(p: Props) {
@@ -25,6 +31,9 @@ export function IntroScreen(p: Props) {
         {it.appTitle}
       </h1>
       <p className="lead">{it.appSubtitle}</p>
+      <div role="status" className={p.notice ? 'notice' : undefined}>
+        {p.notice}
+      </div>
       <Disclaimer />
       <h2>{it.intro.whatTitle}</h2>
       <p>{it.intro.what}</p>
@@ -72,6 +81,9 @@ export function IntroScreen(p: Props) {
             {it.intro.start}
           </button>
         )}
+      </div>
+      <div className="actions actions--secondary">
+        <ImportButton instrument={p.instrument} onImport={p.onImport} label={it.intro.importJson} />
       </div>
       <p className="source-note">{it.intro.sourceNote}</p>
     </section>

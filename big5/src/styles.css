@@ -609,3 +609,13 @@ h5.scale-row__name {
     break-after: avoid;
   }
 }
+
+.import-error {
+  flex-basis: 100%;
+  color: var(--danger);
+  font-weight: 600;
+  margin: 0;
+}
+.actions--secondary {
+  margin-top: 0.5rem;
+}
