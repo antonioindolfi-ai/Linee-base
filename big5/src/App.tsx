@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { config } from './config';
 import { it } from './i18n/it';
 import { ipipNeo120 } from './data/instrument';
+import normsFile from './data/norms.json';
+import type { NormsFile } from './lib/norms';
 import { InstructionsScreen } from './screens/InstructionsScreen';
 import { IntroScreen } from './screens/IntroScreen';
 import { QuestionnaireScreen } from './screens/QuestionnaireScreen';
@@ -22,6 +24,7 @@ import type { Likert } from './lib/types';
 
 const instrument = ipipNeo120;
 const items = instrument.items;
+const normSets = (normsFile as NormsFile).sets;
 const blank = () => newSession(instrument.id, instrument.version, config.omitFacetO6);
 
 export function App() {
@@ -107,6 +110,7 @@ export function App() {
         <ReportScreen
           instrument={instrument}
           session={session}
+          normSets={normSets}
           onRestart={restart}
           onErase={eraseAll}
           onImport={(s) => setSession(s)}

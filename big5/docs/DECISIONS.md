@@ -63,3 +63,20 @@ Registro delle scelte non dettate esplicitamente da `docs/SPEC.md`.
   questionario.
 - **Content Security Policy** con `connect-src 'none'`, inserita solo nella build di produzione:
   il browser stesso blocca qualunque chiamata di rete.
+
+## Report e testi (milestone c)
+
+- **Metrica delle barre**: senza norme, POMP del dominio o della faccetta; con norme, percentile
+  (limitato a 1–99). Sulla barra due segni verticali mostrano le soglie tra le fasce: 37,5 e 62,5
+  POMP, che corrispondono alle medie 2,5 e 3,5; con norme, i percentili 30 e 70.
+- **Norme parziali**: se il file normativo non contiene una scala, quella scala ricade sul POMP.
+  Le norme non si applicano mai ad Apertura quando O6 è esclusa: il punteggio è fuori standard.
+- **Gruppo normativo**: se il file prevede gruppi per sesso o età, il report mostra due campi
+  facoltativi (non salvati) per scegliere il gruppo.
+- **Testi interpretativi**: scritti in seconda persona e, dove possibile, senza accordi di genere
+  (ad es. «una persona affidabile»). Un test verifica il numero di parole, l'assenza di lessico
+  clinico e la presenza della seconda persona.
+- **Riferimento Goldberg et al. (2006)**: citato nella forma abbreviata della specifica.
+- **Stampa**: A4 con margini di 14 mm. Riepilogo e indicatori di qualità in prima pagina, una
+  pagina per dominio, poi «Come leggere i risultati». Le azioni sono nascoste e i colori delle
+  barre conservati (`print-color-adjust: exact`).
