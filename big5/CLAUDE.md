@@ -5,6 +5,7 @@ Codice e commenti in inglese; interfaccia e documentazione in italiano.
 Scelte autonome: `docs/DECISIONS.md`. Dubbi di traduzione: `docs/REVIEW.md`.
 
 ## 2. Regole vincolanti
+
 1. Fedeltà allo strumento: testo, ordine, chiave e scala degli item provengono esclusivamente dalle fonti della sezione 3. Davanti a un dato mancante o ambiguo, fermati e chiedimi.
 2. Privacy by design: risposte e risultati restano sul dispositivo. Zero backend, analytics, cookie e chiamate di rete a runtime; font e risorse inclusi nel bundle.
 3. Uso descrittivo: avviso visibile in apertura e nel report. Strumento di autoconoscenza, privo di valore clinico o diagnostico, escluso da selezione e valutazione del personale.
@@ -13,6 +14,7 @@ Scelte autonome: `docs/DECISIONS.md`. Dubbi di traduzione: `docs/REVIEW.md`.
 6. Dipendenze: solo quelle della sezione 10; per altre chiedimi conferma. Le scelte prese in autonomia vanno in docs/DECISIONS.md.
 
 ## 4. Controlli di integrità (test automatici sul JSON generato)
+
 - 120 item; n da 1 a 120, unici; textIt e textEn presenti.
 - Posizione: per l'item n, p = (n − 1) mod 30, facet = ⌊p / 5⌋ + 1, domain = "NEOAC"[p mod 5]. La colonna Key della fonte (es. "+N1", "-A6") coincide con domain, facet e keyed.
 - 4 item per faccetta, 24 per dominio.
@@ -20,5 +22,6 @@ Scelte autonome: `docs/DECISIONS.md`. Dubbi di traduzione: `docs/REVIEW.md`.
 - Se un controllo fallisce: fermati e riportami le differenze. I dati restano quelli della fonte.
 
 ## Comandi
+
 - `npm run check` = typecheck + lint + test (da eseguire a ogni milestone).
 - `npm run import:ipip` rigenera `src/data/ipip-neo-120.json` dalla fonte (vendor/ipip o rete).
