@@ -40,3 +40,26 @@ Registro delle scelte non dettate esplicitamente da `docs/SPEC.md`.
 - **Sequenze identiche**: calcolate nell'ordine di somministrazione; con O6 esclusa, i 4 item non
   somministrati non spezzano la sequenza (vengono saltati).
 - **Coppie opposte**: contano solo le coppie i cui item sono stati entrambi somministrati.
+
+## Somministrazione (milestone b)
+
+- **Correzioni solo in visualizzazione** (decise dall'utente, vedi `src/content/overrides.it.ts`):
+  item 34 «Creo» → «Credo»; faccetta N5 mostrata come «Eccessi (controllo degli impulsi, scala
+  inversa)». Il JSON resta identico alla fonte e un test verifica che il testo sorgente
+  corrisponda a quello atteso dall'override.
+- **Note nel report** per N3 (non è una diagnosi), N5 e O6 (orientamento progressista).
+- **Opzioni di risposta come pulsanti** (`aria-pressed`) in un gruppo etichettato, non come radio.
+  Con l'avanzamento automatico, le frecce di un radiogroup nativo selezionerebbero e farebbero
+  avanzare per errore. Tab/Invio/Spazio e i tasti 1–5 funzionano sempre.
+- **Focus**: a ogni nuova frase il focus va al testo dell'item (h1), così lo screen reader lo legge.
+- **Pulsante «Avanti»**: attivo solo se la frase ha già una risposta; serve dopo «Indietro» per
+  proseguire senza cambiare risposta. Non si possono saltare item.
+- **Tempo di risposta**: misurato dalla comparsa della frase alla risposta (`performance.now`),
+  arrotondato al ms. Se si risponde di nuovo dopo «Indietro», si registra l'ultimo tempo e si conta
+  il numero di risposte date (`answerCount`).
+- **Ripresa**: alla riapertura l'app torna esattamente alla schermata e alla frase salvate.
+- **Opzione O6**: modificabile nell'Intro solo prima della prima risposta. Default da `config.ts`.
+- **Archiviazione non disponibile**: l'app funziona comunque e mostra un avviso durante il
+  questionario.
+- **Content Security Policy** con `connect-src 'none'`, inserita solo nella build di produzione:
+  il browser stesso blocca qualunque chiamata di rete.
