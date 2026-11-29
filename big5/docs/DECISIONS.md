@@ -100,3 +100,9 @@ Registro delle scelte non dettate esplicitamente da `docs/SPEC.md`.
   registrata e il test fallisce se ce n'è anche una.
 - **axe**: regole WCAG 2.0/2.1/2.2 A e AA più best practice, su tutte le schermate e in entrambi i
   temi. Il test fallisce per qualunque violazione serious o critical.
+
+## Pubblicazione
+
+- **GitHub Pages**: la build è committata in `big5-app/`, alla radice del repository (approvato
+  dall'utente). Viene pubblicata dal Pages già attivo, senza workflow. Si rigenera con
+  `npm run build:pages`.

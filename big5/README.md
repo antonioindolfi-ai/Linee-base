@@ -35,16 +35,20 @@ npm run dev          # server di sviluppo (http://localhost:5173)
 
 ## Deploy su GitHub Pages
 
-La build usa per default un base path relativo (`./`), quindi funziona in qualunque sottocartella.
-Per un percorso assoluto, impostalo al momento della build:
+La versione compilata è committata nella cartella `big5-app/`, alla radice del repository. GitHub
+Pages la pubblica insieme agli altri file del branch servito, ad esempio
+`https://antonioindolfi-ai.github.io/linee-base/big5-app/` se Pages serve `main` dalla radice.
+
+Per aggiornarla dopo una modifica:
 
 ```bash
-BASE_PATH=/Linee-base/ npm run build
+cd big5
+npm run build:pages   # build + copia di dist/ in ../big5-app/
+git add ../big5-app && git commit -m "build: update big5-app"
 ```
 
-Poi pubblica il contenuto di `dist/`, ad esempio con un'azione `actions/deploy-pages` o sul branch
-`gh-pages`. Nel repository non è incluso un workflow di deploy: la radice contiene altri file e la
-configurazione di Pages va decisa a livello di repository.
+La build usa un base path relativo (`./`), quindi funziona in qualunque sottocartella. Per un
+percorso assoluto: `BASE_PATH=/percorso/ npm run build`.
 
 ## Struttura
 
@@ -137,7 +141,8 @@ La licenza del codice dell'app non è ancora definita (vedi «Punti aperti»).
    `@types/*`. Il parser HTML scelto è `node-html-parser`.
 7. **Import da Intro**: oltre che dal report, un file JSON esportato si può importare anche dalla
    schermata iniziale, per ripristinare i dati dopo averli cancellati.
-8. **Deploy**: nessun workflow GitHub Actions incluso (vedi «Deploy su GitHub Pages»).
+8. **Deploy**: invece di un workflow GitHub Actions, la build è committata in `big5-app/` e
+   pubblicata dal GitHub Pages già attivo sul repository (approvato).
 
 ## Punti aperti
 
