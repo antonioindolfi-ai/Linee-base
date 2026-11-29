@@ -1,0 +1,7 @@
+dist
+node_modules
+vendor
+src/data/ipip-neo-120.json
+playwright-report
+test-results
+docs/SPEC.md

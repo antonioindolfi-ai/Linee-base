@@ -1,0 +1,191 @@
+{
+  "domains": {
+    "N": {
+      "name": "Nevroticismo",
+      "definition": "Quanto spesso e con quanta intensità provi emozioni come preoccupazione, irritazione o scoraggiamento.",
+      "low": "Di solito mantieni la calma anche quando le cose si complicano: le preoccupazioni ti sfiorano senza fermarti e ti riprendi in fretta dalle delusioni. È una risorsa nelle emergenze, nelle trattative e nei ruoli in cui serve sangue freddo. Il rovescio è che potresti sottovalutare rischi reali o segnali di disagio, tuoi e altrui, e sembrare poco partecipe quando gli altri cercano vicinanza emotiva.",
+      "intermediate": "Provi preoccupazione, irritazione o scoraggiamento in misura simile a molte persone: le reazioni ci sono, ma in genere restano proporzionate alla situazione e passano. Questo ti permette di cogliere i segnali di allarme senza che ti travolgano. Nei periodi di forte pressione, però, le emozioni spiacevoli possono farsi più presenti del solito: in quei momenti ti aiuta riconoscerle presto e concederti pause per recuperare.",
+      "high": "Senti le emozioni spiacevoli con intensità: preoccupazioni, irritazione o momenti di sconforto arrivano facilmente e possono durare. Questa sensibilità ti porta a notare i rischi, a decidere con prudenza e a capire le difficoltà altrui. Il costo è una fatica maggiore nei periodi di stress, quando i pensieri tendono a girare a vuoto. Ambienti prevedibili, il sostegno delle persone vicine e abitudini che ti aiutano a recuperare energie fanno spesso la differenza."
+    },
+    "E": {
+      "name": "Estroversione",
+      "definition": "Quanto cerchi la compagnia degli altri, l’attività e la stimolazione dell’ambiente.",
+      "low": "Preferisci ritmi tranquilli e piccoli gruppi alla folla e al rumore. Ti trovi bene a lavorare in autonomia, ascolti più che parlare e ricarichi le energie stando per conto tuo. Sono qualità preziose nelle attività che richiedono concentrazione, riflessione e continuità. In contesti molto sociali o competitivi, però, potresti dare un’impressione di distanza o lasciare spazio a chi si fa sentire di più, anche quando le tue idee meritano attenzione.",
+      "intermediate": "Stai bene in compagnia ma apprezzi anche i momenti per conto tuo, e sai alternare iniziativa e ascolto a seconda della situazione. Questa flessibilità ti mette a tuo agio in contesti diversi, dal lavoro di gruppo alle attività individuali. Il rischio è di non avere una preferenza netta da comunicare: può essere utile chiarire, a te e agli altri, quando ti serve stimolo e quando ti serve quiete.",
+      "high": "Cerchi la compagnia, ti piace stare al centro delle attività e prendi l’iniziativa con facilità. Porti energia, buonumore e voglia di fare, qualità che si notano nel lavoro di squadra, nelle relazioni con il pubblico e nei ruoli di guida. D’altra parte, la ricerca di stimoli può portarti a decidere in fretta, a parlare più che ascoltare o a sentirti a disagio nei compiti lunghi e solitari."
+    },
+    "O": {
+      "name": "Apertura all’esperienza",
+      "definition": "Quanto ti attirano idee nuove, immaginazione, arte, emozioni e cambiamento.",
+      "low": "Preferisci ciò che è concreto, collaudato e familiare alle novità e alle teorie astratte. Hai un approccio pratico, guardi ai risultati e apprezzi tradizioni e abitudini consolidate. Questa concretezza è un punto di forza nei contesti che richiedono affidabilità, procedure chiare e continuità. Il rovescio è una minore disponibilità a cambiare strada: quando le circostanze mutano in fretta, può costarti adattarti o considerare punti di vista lontani dai tuoi.",
+      "intermediate": "Bilanci curiosità e senso pratico: ti interessano idee ed esperienze nuove, purché abbiano un’utilità o un legame con ciò che già conosci. Sai apprezzare l’arte e la riflessione senza perdere di vista le questioni concrete. Questo equilibrio ti aiuta a mediare tra chi propone innovazioni e chi difende le abitudini. A volte, però, potresti rinunciare a esplorare una strada promettente solo perché non è ancora collaudata.",
+      "high": "Ti attirano idee nuove, immaginazione, arte e discussioni astratte, e vivi le emozioni con intensità. Cerchi varietà, ti piace cambiare e mettere in discussione le convenzioni. Sono qualità che danno frutti nei lavori creativi, nella ricerca e nei contesti che cambiano spesso. Il costo può essere una certa insofferenza per la routine e per i compiti ripetitivi, oppure la tendenza a inseguire molte idee senza portarle tutte a termine."
+    },
+    "A": {
+      "name": "Gradevolezza",
+      "definition": "Quanto ti orienti alla fiducia, alla collaborazione e all’attenzione verso gli altri.",
+      "low": "Dici quello che pensi, difendi i tuoi interessi e non ti lasci convincere facilmente. Valuti le persone con spirito critico prima di concedere fiducia e non temi il confronto. Questa franchezza è utile nelle trattative, nelle decisioni difficili e nei ruoli in cui bisogna saper dire di no. Il rovescio è che il tuo stile può sembrare duro o competitivo, e qualche conflitto si potrebbe evitare con un po’ più di tatto.",
+      "intermediate": "Collabori volentieri e tieni conto delle esigenze altrui, ma sai anche far valere le tue ragioni quando serve. Concedi fiducia in modo misurato, osservando come si comportano le persone. Questo equilibrio ti permette di lavorare bene in gruppo senza rinunciare a una posizione critica. Nei momenti di tensione potresti oscillare tra il desiderio di andare d’accordo e quello di affermarti: chiarire le tue priorità ti aiuta a scegliere.",
+      "high": "Ti fidi degli altri, cerchi la collaborazione e ti fa piacere aiutare. Eviti i conflitti, presti attenzione a chi è in difficoltà e preferisci la modestia al metterti in mostra. Queste qualità creano un clima sereno e sono preziose nel lavoro di cura, nei servizi alle persone e nei gruppi. Il costo può essere la difficoltà a dire di no, a difendere i tuoi interessi o a riconoscere chi approfitta della tua disponibilità."
+    },
+    "C": {
+      "name": "Coscienziosità",
+      "definition": "Quanto pianifichi, ti organizzi e porti a termine gli impegni con costanza.",
+      "low": "Preferisci la flessibilità ai piani rigidi: ti adatti, improvvisi e segui l’ispirazione del momento più che una tabella di marcia. Questa spontaneità aiuta nei contesti che cambiano in fretta e nelle attività creative, dove la rigidità sarebbe un ostacolo. Il rovescio riguarda scadenze, ordine e impegni a lungo termine: possono scivolare, e chi lavora con te potrebbe aver bisogno di più prevedibilità. Promemoria e scadenze intermedie possono aiutarti.",
+      "intermediate": "Sai organizzarti e portare a termine gli impegni importanti, senza però vivere ogni dettaglio come un obbligo. Alterni pianificazione e flessibilità a seconda di quanto conta il risultato. Questo ti permette di essere una persona affidabile senza rigidità e di adattarti agli imprevisti. Nei periodi pieni o poco strutturati, però, qualche compito meno urgente rischia di restare indietro: fissare priorità chiare ti aiuta a non perderlo di vista.",
+      "high": "Pianifichi, tieni in ordine le tue cose e porti a termine ciò che inizi. Mantieni le promesse, rispetti le regole e ti impegni per ottenere buoni risultati, riflettendo prima di agire. Queste qualità sono molto apprezzate nello studio, nel lavoro e in ogni ruolo di responsabilità. Il costo può essere una certa rigidità: difficoltà a delegare, a improvvisare o a concederti pause, e un livello di esigenza alto, verso di te e verso gli altri."
+    }
+  },
+  "facets": {
+    "N1": {
+      "low": "Ti preoccupi poco e affronti l’incertezza con serenità. Questo ti lascia energie per agire; il rischio è sottovalutare problemi che meriterebbero un po’ di attenzione in anticipo.",
+      "intermediate": "Ti preoccupi quanto basta: le incertezze ti fanno riflettere senza bloccarti. Nei periodi più carichi, però, i pensieri sul futuro possono diventare più insistenti del solito.",
+      "high": "Ti capita spesso di temere il peggio e di sentirti sotto pressione. Questo ti rende previdente e capace di prepararti; il costo è una tensione che può stancare e togliere serenità."
+    },
+    "N2": {
+      "low": "Raramente ti irriti e mantieni la pazienza anche davanti a torti o ritardi. Questo favorisce la convivenza; il rovescio è che potresti tacere quando sarebbe giusto far valere le tue ragioni.",
+      "intermediate": "Ti arrabbi in situazioni che lo giustificano, ma di solito riesci a contenerti. Sotto stress o nei momenti di stanchezza la pazienza può accorciarsi più di quanto vorresti.",
+      "high": "Ti irriti con facilità e lo mostri apertamente. Questa reattività segnala subito ciò che non va e può dare energia per cambiare le cose; il costo sono tensioni nelle relazioni e parole di cui potresti pentirti."
+    },
+    "N3": {
+      "low": "Di solito ti senti in pace con te e recuperi in fretta il buonumore dopo le delusioni. È una base solida; il rischio è minimizzare momenti difficili che meriterebbero ascolto.",
+      "intermediate": "Attraversi momenti di scoraggiamento come capita a molte persone, ma in genere passano. Nei periodi pesanti può aiutarti parlarne con qualcuno di fiducia e concederti tempo.",
+      "high": "Ti capita spesso di sentirti giù di morale o poco soddisfatto di come sei. Questa sensibilità favorisce introspezione ed empatia; il costo è una fatica che pesa sulle giornate. Se dura a lungo, parlarne con qualcuno può aiutare."
+    },
+    "N4": {
+      "low": "Ti senti a tuo agio anche con persone nuove o in situazioni sociali delicate. Questo ti aiuta a farti avanti; il rovescio è che potresti non accorgerti dell’imbarazzo altrui.",
+      "intermediate": "In genere te la cavi bene con gli altri, ma alcune situazioni, come parlare in pubblico o incontrare persone sconosciute, possono metterti un po’ a disagio.",
+      "high": "Avvicinare persone nuove o attirare l’attenzione ti mette a disagio, e stai meglio tra persone conosciute. Questo favorisce discrezione e rapporti profondi; il costo è rinunciare a occasioni per timore del giudizio altrui."
+    },
+    "N5": {
+      "low": "Resisti facilmente alle tentazioni e sai rinunciare a un piacere immediato. Questo aiuta a mantenere buone abitudini; il rovescio può essere una certa difficoltà a lasciarti andare e goderti il momento.",
+      "intermediate": "Di solito controlli i tuoi impulsi, ma ogni tanto cedi a un desiderio, soprattutto nei momenti di stanchezza o di stress. Conoscere queste situazioni ti aiuta a gestirle.",
+      "high": "Ti capita di cedere ai desideri del momento, come cibo, acquisti o divertimenti, anche quando poi te ne penti. Sai goderti la vita; il costo può pesare su salute, spese e obiettivi di lungo periodo."
+    },
+    "N6": {
+      "low": "Mantieni la lucidità sotto pressione e affronti gli imprevisti con sicurezza. È una risorsa preziosa nelle emergenze; il rischio è sopravvalutare le tue forze e non chiedere aiuto quando servirebbe.",
+      "intermediate": "Di solito reggi bene la pressione, ma quando i problemi si accumulano puoi avere la sensazione di non farcela. Suddividere i compiti e chiedere supporto ti aiuta a ritrovare il controllo.",
+      "high": "Nei momenti critici tendi a sentirti in difficoltà e a dubitare di poter affrontare le cose. Questo ti porta a cercare il confronto con gli altri; il costo è una minore fiducia nelle tue capacità sotto pressione."
+    },
+    "E1": {
+      "low": "Ti apri agli altri lentamente e preferisci pochi rapporti scelti con cura. Questo dà profondità ai legami; il rovescio è che chi non ti conosce può percepirti come una persona distante.",
+      "intermediate": "Sei cordiale con le persone, ma ti serve un po’ di tempo prima di sentirti in confidenza. Questo equilibrio ti permette rapporti sereni senza esporti troppo presto.",
+      "high": "Fai amicizia facilmente e metti gli altri a proprio agio. Questo calore apre porte nelle relazioni e nel lavoro; il costo può essere disperdere energie in molti rapporti poco approfonditi."
+    },
+    "E2": {
+      "low": "Preferisci la tranquillità e la compagnia di poche persone a feste e folla. Questo ti permette concentrazione e recupero delle energie; il rovescio è perdere occasioni di conoscere gente nuova.",
+      "intermediate": "Ti piace stare in gruppo, ma apprezzi anche i momenti di solitudine. Sai scegliere quando cercare compagnia e quando prenderti uno spazio tutto per te.",
+      "high": "Ami le grandi feste, i gruppi numerosi e parlare con molte persone diverse. Questo ti rende un punto di riferimento sociale; il costo può essere una certa insofferenza per la solitudine."
+    },
+    "E3": {
+      "low": "Preferisci che siano altri a guidare e ti trovi bene in un ruolo di supporto. Questo favorisce la collaborazione; il rovescio è che le tue idee rischiano di restare poco ascoltate.",
+      "intermediate": "Prendi l’iniziativa quando la situazione lo richiede, ma non senti il bisogno di guidare sempre. Sai lasciare spazio agli altri quando hanno più competenza di te.",
+      "high": "Ti viene naturale prendere il comando, dirigere le attività e far sentire la tua voce. Questo è utile nei ruoli di responsabilità; il costo può essere lasciare poco spazio alle opinioni altrui."
+    },
+    "E4": {
+      "low": "Preferisci ritmi rilassati e ti prendi il tempo necessario. Questo favorisce calma e riflessione; il rovescio è che, negli ambienti molto veloci, potresti faticare a tenere il passo.",
+      "intermediate": "Alterni periodi di grande attività a momenti di pausa. Sai accelerare quando serve, senza vivere ogni giornata di corsa e senza trascurare il riposo.",
+      "high": "Sei sempre in movimento, riempi il tempo libero di attività e lavori a ritmo sostenuto. Questa energia ti fa realizzare molto; il costo è il rischio di stancarti e di trascurare il riposo."
+    },
+    "E5": {
+      "low": "Preferisci la sicurezza al rischio e trovi poco attraenti le emozioni forti. Questo ti protegge da scelte avventate; il rovescio è rinunciare a esperienze che potrebbero arricchirti.",
+      "intermediate": "Ti piace una dose di avventura, purché il rischio resti sotto controllo. Sai concederti esperienze nuove senza cercare il brivido a ogni costo.",
+      "high": "Cerchi avventura, emozioni intense e situazioni fuori dall’ordinario. Questa audacia porta esperienze ricche e coraggio davanti alle novità; il costo può essere esporti a rischi inutili o annoiarti nella routine."
+    },
+    "E6": {
+      "low": "Esprimi gioia ed entusiasmo in modo contenuto e misurato. Questo dà un’impressione di serietà e credibilità; il rovescio è che gli altri potrebbero non cogliere quanto ti senti bene.",
+      "intermediate": "Provi gioia e buonumore con regolarità, senza eccessi. Sai divertirti e trasmettere serenità, mantenendo un tono equilibrato anche nei momenti più allegri.",
+      "high": "Sprizzi gioia, ti diverti molto e vedi spesso il lato positivo della vita. Questo entusiasmo è contagioso; il costo può essere sottovalutare problemi reali o sembrare fuori tono nei momenti seri."
+    },
+    "O1": {
+      "low": "Hai uno stile di pensiero concreto e preferisci i fatti alle fantasie. Questo ti rende efficace sui problemi pratici; il rovescio è che le idee molto creative possono sembrarti poco utili.",
+      "intermediate": "Ti concedi di fantasticare ogni tanto, ma resti con i piedi per terra. Sai usare l’immaginazione quando serve senza perdere il contatto con la realtà.",
+      "high": "Hai una fervida immaginazione e ti piace perderti nei tuoi pensieri e sognare a occhi aperti. Questo alimenta la creatività; il costo può essere distrarti dai compiti più concreti."
+    },
+    "O2": {
+      "low": "L’arte, la poesia e la bellezza estetica occupano poco spazio nei tuoi interessi. Ti concentri su altro; il rovescio è perdere fonti di ispirazione e di piacere che altri trovano preziose.",
+      "intermediate": "Apprezzi l’arte e la bellezza in alcune forme o occasioni, senza farne un interesse centrale. Puoi scoprire nuove passioni se trovi il linguaggio artistico più vicino a te.",
+      "high": "Vedi bellezza dove altri non la notano e l’arte ha per te grande importanza. Questa sensibilità arricchisce la vita e il lavoro creativo; il costo può essere la fatica negli ambienti poco curati o molto tecnici."
+    },
+    "O3": {
+      "low": "Presti poca attenzione alle tue reazioni emotive e preferisci ragionare a mente fredda. Questo aiuta nelle decisioni lucide; il rovescio è che potresti fraintendere ciò che provi tu o ciò che provano gli altri.",
+      "intermediate": "Riconosci le tue emozioni e quelle altrui, senza lasciarti guidare solo da esse. Sai dare loro spazio e, quando serve, metterle da parte per decidere.",
+      "high": "Vivi le emozioni intensamente e senti con forza quelle degli altri. Questa sensibilità favorisce empatia ed espressività; il costo può essere lasciarti travolgere nei momenti più carichi."
+    },
+    "O4": {
+      "low": "Preferisci le cose che conosci, le abitudini e le tradizioni. Questo garantisce stabilità e continuità; il rovescio è la fatica ad adattarti quando i cambiamenti sono inevitabili.",
+      "intermediate": "Accetti volentieri qualche novità, ma ti piace avere punti fermi. Sai alternare routine e varietà a seconda della situazione e di ciò che ti serve in quel momento.",
+      "high": "Preferisci la varietà alla routine e cerchi volentieri esperienze, luoghi e modi di fare nuovi. Questo favorisce adattabilità e curiosità; il costo può essere annoiarti nelle attività ripetitive."
+    },
+    "O5": {
+      "low": "Preferisci i discorsi concreti alle discussioni teoriche o filosofiche. Questo ti porta dritto al punto; il rovescio è che i concetti astratti possono sembrarti inutili anche quando aiuterebbero.",
+      "intermediate": "Ti interessano le idee e i ragionamenti, soprattutto quando hanno risvolti pratici. Sai affrontare temi complessi senza cercarli a ogni costo.",
+      "high": "Ti piace leggere cose impegnative, ragionare su concetti astratti e discutere di teoria. Questo alimenta analisi e curiosità; il costo può essere perdere di vista gli aspetti pratici o annoiare chi preferisce la concretezza."
+    },
+    "O6": {
+      "low": "Le tue opinioni sociali e politiche tendono verso posizioni tradizionali, attente all’ordine e alle regole. Questo dà stabilità ai tuoi valori; il rovescio può essere una minore apertura verso visioni molto diverse dalla tua.",
+      "intermediate": "Le tue opinioni sociali e politiche combinano elementi tradizionali e progressisti. Questo ti permette di comprendere punti di vista diversi, senza riconoscerti del tutto in una sola posizione.",
+      "high": "Le tue opinioni sociali e politiche tendono verso posizioni progressiste e mettono in discussione regole e autorità tradizionali. Questo favorisce l’apertura al cambiamento; il rovescio può essere una minore apertura verso visioni tradizionali."
+    },
+    "A1": {
+      "low": "Valuti le persone con cautela prima di fidarti e non dai per scontate le buone intenzioni altrui. Questo ti protegge dagli inganni; il rovescio è che il sospetto può raffreddare le relazioni.",
+      "intermediate": "Concedi fiducia in modo misurato: credi nelle buone intenzioni degli altri, ma resti vigile se qualcosa non torna. Questo equilibrio ti protegge senza chiuderti.",
+      "high": "Ti fidi degli altri e credi nelle loro buone intenzioni. Questo crea relazioni distese e collaborative; il costo può essere farti ingannare da chi approfitta della tua apertura."
+    },
+    "A2": {
+      "low": "Hai un approccio pragmatico alle regole e alle relazioni e sai usare la strategia per ottenere ciò che vuoi. Questo può aiutare nelle trattative; il rovescio è che gli altri potrebbero fidarsi meno di te.",
+      "intermediate": "In genere agisci con correttezza, ma in alcune situazioni competitive puoi concederti qualche strategia in più per raggiungere i tuoi obiettivi.",
+      "high": "Agisci con lealtà, non approfitti degli altri e non imbrogli per ottenere un vantaggio. Questo ti rende una persona di cui fidarsi; il costo può essere trovarti in svantaggio negli ambienti molto competitivi."
+    },
+    "A3": {
+      "low": "Dedichi le tue energie soprattutto ai tuoi obiettivi e ai tuoi impegni. Questo ti aiuta a proteggere tempo e priorità; il rovescio è che gli altri potrebbero sentirsi poco considerati.",
+      "intermediate": "Aiuti volentieri gli altri quando puoi, senza trascurare le tue necessità. Sai trovare un equilibrio tra la disponibilità verso gli altri e la cura di te.",
+      "high": "Ami aiutare gli altri, ti preoccupi per loro e dedichi volentieri tempo a chi ne ha bisogno. Questa generosità crea legami forti; il costo può essere trascurare i tuoi bisogni o stancarti."
+    },
+    "A4": {
+      "low": "Non eviti lo scontro e difendi le tue posizioni con decisione, anche alzando i toni. Questo ti fa rispettare; il rovescio è che i conflitti possono lasciare strascichi nelle relazioni.",
+      "intermediate": "Preferisci l’accordo, ma sai affrontare un confronto quando serve. Riesci in genere a esprimere il disaccordo senza compromettere i rapporti.",
+      "high": "Eviti i litigi, non serbi rancore e cerchi sempre una via d’intesa. Questo favorisce un clima sereno; il costo può essere rinunciare alle tue ragioni pur di evitare tensioni."
+    },
+    "A5": {
+      "low": "Hai un’alta considerazione di te e non esiti a mettere in luce le tue qualità. Questa sicurezza aiuta a farti valere; il rovescio è che gli altri potrebbero percepirla come presunzione.",
+      "intermediate": "Riconosci i tuoi meriti senza esagerare e sai anche parlarne quando serve. Questo equilibrio ti permette di farti valere senza mettere in ombra gli altri.",
+      "high": "Non ti metti in mostra e preferisci lasciare spazio agli altri. Questa umiltà è apprezzata e facilita la collaborazione; il costo può essere sottovalutarti o vedere i tuoi meriti attribuiti ad altri."
+    },
+    "A6": {
+      "low": "Affronti i problemi altrui con distacco e preferisci soluzioni razionali alle emozioni. Questo aiuta a decidere con lucidità; il rovescio è che puoi sembrare indifferente a chi è in difficoltà.",
+      "intermediate": "Le difficoltà altrui ti toccano, ma riesci a mantenere un certo distacco. Questo ti permette di aiutare senza farti sopraffare dalle emozioni.",
+      "high": "Provi forte vicinanza per chi è in difficoltà e ti è difficile ignorare i bisogni degli altri. Questa compassione spinge all’aiuto concreto; il costo può essere farti carico di troppi problemi altrui."
+    },
+    "C1": {
+      "low": "Ti capita di dubitare delle tue capacità di portare a termine i compiti. Questo ti rende prudente nel prendere impegni; il rovescio è rinunciare a sfide che saresti in grado di affrontare.",
+      "intermediate": "Hai fiducia nelle tue capacità nella maggior parte delle situazioni, pur con qualche incertezza davanti a compiti nuovi o molto complessi.",
+      "high": "Hai fiducia nelle tue capacità, sai come fare le cose e porti a termine i compiti con successo. Questa sicurezza ti rende efficace; il costo può essere sottovalutare le difficoltà o il contributo altrui."
+    },
+    "C2": {
+      "low": "Non dai molto peso all’ordine e ti capita di lasciare le cose in giro. Questo ti lascia flessibilità; il rovescio è perdere tempo a cercare ciò che serve e creare disagio a chi condivide gli spazi con te.",
+      "intermediate": "Tieni in ordine ciò che conta, senza farne una regola rigida. Sai tollerare un po’ di disordine quando hai altre priorità più urgenti.",
+      "high": "Ti piace mettere in ordine e avere ogni cosa al suo posto. Questo rende il lavoro efficiente; il costo può essere la difficoltà a tollerare il disordine altrui o gli imprevisti."
+    },
+    "C3": {
+      "low": "Vivi regole e impegni con una certa libertà e ti capita di cambiare programma. Questo ti rende flessibile; il rovescio è che gli altri possono faticare a contare su di te.",
+      "intermediate": "Mantieni in genere le promesse e rispetti le regole, anche se a volte le interpreti con una certa elasticità quando ti sembrano poco sensate.",
+      "high": "Mantieni le promesse, dici la verità e rispetti le regole. Questo ti rende una persona affidabile; il costo può essere una certa rigidità nelle situazioni in cui le regole andrebbero adattate."
+    },
+    "C4": {
+      "low": "Fai il necessario senza puntare a obiettivi ambiziosi. Questo ti protegge dallo stress e lascia spazio ad altro; il rovescio è non sfruttare appieno le tue potenzialità.",
+      "intermediate": "Ti impegni per ottenere buoni risultati, ma senza sacrificare tutto il resto. Sai quando dare il massimo e quando invece accontentarti.",
+      "high": "Lavori sodo, punti in alto e fai più di quanto ci si aspetta da te. Questo porta risultati importanti; il costo può essere stress, perfezionismo e poco tempo per te."
+    },
+    "C5": {
+      "low": "Ti è difficile iniziare i compiti e ti capita di rimandare o perdere tempo. Questo lascia spazio alla spontaneità; il rovescio sono scadenze affrontate sotto pressione e obiettivi lasciati a metà.",
+      "intermediate": "Sai metterti al lavoro sulle cose importanti, anche se a volte ti serve una spinta per cominciare quelle meno piacevoli.",
+      "high": "Inizi i compiti senza rimandare e porti a termine i tuoi piani. Questa costanza ti fa raggiungere gli obiettivi; il costo può essere la difficoltà a concederti pause o a cambiare programma."
+    },
+    "C6": {
+      "low": "Prendi decisioni rapide e ti butti nelle cose senza pensarci troppo. Questo è utile quando serve prontezza; il rovescio sono scelte affrettate di cui potresti pentirti.",
+      "intermediate": "Rifletti prima delle decisioni importanti, ma sai anche agire d’istinto quando il tempo stringe o la posta in gioco è bassa.",
+      "high": "Rifletti a lungo prima di agire e valuti con attenzione le conseguenze. Questo ti protegge dagli errori; il costo può essere lentezza o occasioni perse per eccesso di prudenza."
+    }
+  }
+}
